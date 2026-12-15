@@ -1,20 +1,47 @@
-# Hey, I'm Relmo 👋
+# Hi, I'm Relmo 👋
 
-I'm a developer interested in building things, exploring technology, and learning how things work.
+**Developer | Cybersecurity Enthusiast | Lifelong Learner**
 
-### 🚀 About Me
-- 💻 Interested in Software Development & Cybersecurity
-- 🌱 Currently learning Python, JavaScript & Web Development
-- 🔐 Exploring Ethical Hacking
-- 🎮 Into Gaming, Music & Technology
-- 🎯 Always learning and building something new
+I'm a developer passionate about technology, software development, and cybersecurity. I enjoy exploring new technologies, solving problems, and turning ideas into practical projects.
 
-### 🛠️ Technologies & Tools
-`Python` · `JavaScript` · `HTML` · `CSS` · `React` · `Git` · `Linux`
+### About Me
 
-### 📫 Find Me
+- 💻 Interested in Software Development & Cybersecurity.
+- 🔐 Exploring Web Security and Ethical Hacking.
+- 🌱 Continuously improving my programming skills.
+- 🛠️ Building projects and experimenting with new technologies.
+- 🎮 Gaming and music enthusiast.
+
+### Tech Stack
+
+**Languages**
+- Python
+- JavaScript
+- HTML & CSS
+
+**Tools & Technologies**
+- Git & GitHub
+- Linux
+- React
+- VS Code
+
+### Currently Learning
+
+- Python & JavaScript
+- Frontend Development
+- Web Application Security
+- Practical Cybersecurity
+
+### GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent)
+
+### Connect With Me
+
 - GitHub: [@Relmoo](https://github.com/Relmoo)
 
 ---
 
-*"Build. Break. Learn. Repeat."*
+*Always curious. Always building.*
