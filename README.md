@@ -1,47 +1,40 @@
-# Hi, I'm Relmo 👋
+# Hey, I'm Relmo 👋
 
-**Developer | Cybersecurity Enthusiast | Lifelong Learner**
+### Developer · Cybersecurity Enthusiast · Tech Explorer
 
-I'm a developer passionate about technology, software development, and cybersecurity. I enjoy exploring new technologies, solving problems, and turning ideas into practical projects.
+I'm passionate about technology, software development, and cybersecurity. I enjoy learning how things work, solving problems, and building projects that turn ideas into reality.
 
 ### About Me
 
-- 💻 Interested in Software Development & Cybersecurity.
-- 🔐 Exploring Web Security and Ethical Hacking.
-- 🌱 Continuously improving my programming skills.
-- 🛠️ Building projects and experimenting with new technologies.
-- 🎮 Gaming and music enthusiast.
+- 💻 Interested in software development and web technologies.
+- 🔐 Exploring ethical hacking and web application security.
+- 🌱 Constantly learning and improving my skills.
+- 🛠️ Working on personal projects and experimenting with new ideas.
+- 🎮 Into gaming, music, and everything tech-related.
 
-### Tech Stack
+### Technologies & Tools
 
 **Languages**
-- Python
-- JavaScript
-- HTML & CSS
+- Python · JavaScript · HTML · CSS
 
-**Tools & Technologies**
-- Git & GitHub
-- Linux
-- React
-- VS Code
+**Frameworks & Tools**
+- React · Git · GitHub · Linux · VS Code
 
-### Currently Learning
+### What I'm Focusing On
 
-- Python & JavaScript
-- Frontend Development
-- Web Application Security
-- Practical Cybersecurity
+- Improving my programming fundamentals.
+- Building modern web applications.
+- Learning practical cybersecurity.
+- Exploring new technologies and tools.
 
-### GitHub Activity
+### GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent)
+---
 
 ### Connect With Me
 
-- GitHub: [@Relmoo](https://github.com/Relmoo)
+[GitHub](https://github.com/Relmoo)
 
----
-
-*Always curious. Always building.*
+*Build. Learn. Experiment. Repeat.*
