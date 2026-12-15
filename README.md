@@ -1,40 +1,60 @@
-# Hey, I'm Relmo 👋
+# 👋 Hey, I'm Relmo!
 
-### Developer · Cybersecurity Enthusiast · Tech Explorer
+<p align="center">
+  **Developer | Cybersecurity Enthusiast | Tech Explorer**
+</p>
 
-I'm passionate about technology, software development, and cybersecurity. I enjoy learning how things work, solving problems, and building projects that turn ideas into reality.
-
-### About Me
-
-- 💻 Interested in software development and web technologies.
-- 🔐 Exploring ethical hacking and web application security.
-- 🌱 Constantly learning and improving my skills.
-- 🛠️ Working on personal projects and experimenting with new ideas.
-- 🎮 Into gaming, music, and everything tech-related.
-
-### Technologies & Tools
-
-**Languages**
-- Python · JavaScript · HTML · CSS
-
-**Frameworks & Tools**
-- React · Git · GitHub · Linux · VS Code
-
-### What I'm Focusing On
-
-- Improving my programming fundamentals.
-- Building modern web applications.
-- Learning practical cybersecurity.
-- Exploring new technologies and tools.
-
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent)
+<p align="center">
+  I love building things, exploring technology, and understanding how things work.
+</p>
 
 ---
 
-### Connect With Me
+### 🧑‍💻 About Me
 
-[GitHub](https://github.com/Relmoo)
+I'm a developer passionate about software development and cybersecurity. I enjoy experimenting with new technologies, solving problems, and turning ideas into real projects.
 
-*Build. Learn. Experiment. Repeat.*
+- 🔭 Currently working on personal projects and improving my development skills.
+- 🌱 Learning Python, JavaScript, and modern web technologies.
+- 🔐 Exploring web security, ethical hacking, and cybersecurity.
+- 💡 Interested in open-source projects and continuous learning.
+- 🎮 Outside of coding: gaming, music, and technology.
+
+### ⚙️ Tech Stack
+
+**Languages & Web Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+**Tools & Environment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+### 🎯 Current Focus
+
+- Strengthening my programming fundamentals.
+- Developing practical software projects.
+- Exploring web application security.
+- Learning through experimentation and hands-on practice.
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent" height="165"/>
+</p>
+
+---
+
+<p align="center">
+  **Thanks for visiting my profile!**
+  <br/>
+  *Always learning. Always building.*
+</p>
