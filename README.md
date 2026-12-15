@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Relmo 👋
 
-<!--
-**Relmoo/Relmoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer interested in building things, exploring technology, and learning how things work.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 💻 Interested in Software Development & Cybersecurity
+- 🌱 Currently learning Python, JavaScript & Web Development
+- 🔐 Exploring Ethical Hacking
+- 🎮 Into Gaming, Music & Technology
+- 🎯 Always learning and building something new
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+`Python` · `JavaScript` · `HTML` · `CSS` · `React` · `Git` · `Linux`
+
+### 📫 Find Me
+- GitHub: [@Relmoo](https://github.com/Relmoo)
+
+---
+
+*"Build. Break. Learn. Repeat."*
