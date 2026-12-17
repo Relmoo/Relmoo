@@ -20,22 +20,22 @@
 - 💡 Interested in open-source projects and continuous learning.
 - 🎮 Outside of coding: gaming, music, and technology.
 
-### ⚙️ Tech Stack
+### <h1 align="center">⚙️ Tech Stack</h1>
 
 <p align="center">Languages & Web Development</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+<p align="center">![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)</p>
+<p align="center">![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)</p>
+<p align="center">![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)</p>
+<p align="center">![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)</p>
+<p align="center">![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)</p>
 
 <p align="center">Tools & Environment</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p align="center">![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)</p>
+<p align="center">![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)</p>
+<p align="center">![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)</p>
+<p align="center">![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)</p>
 
 ###<h1 align="center"> 🎯 Current Focus</h1>
 
