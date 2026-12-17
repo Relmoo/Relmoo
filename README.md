@@ -1,60 +1,70 @@
-# <h1 align="center">👋 Hey, I'm Relmo! </h1>
+# 👋 Hey, I'm Relmo!
 
 <p align="center">
-  Developer | Cybersecurity Enthusiast | Tech Explorer
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Developer+%7C+Tech+Enthusiast;Exploring+Cybersecurity;Building+Things+That+Matter" />
 </p>
 
 <p align="center">
-  I love building things, exploring technology, and understanding how things work.
+  <b>Developer • Cybersecurity Enthusiast • Lifelong Learner</b>
 </p>
 
 ---
 
-### <h1 align="center">🧑‍💻 About Me</h1>
+## 🧑‍💻 About Me
 
-<p align="center">I'm a developer passionate about software development and cybersecurity. I enjoy experimenting with new technologies, solving problems, and turning ideas into real projects.</p>
+I'm Relmo, a developer passionate about technology, software engineering, and cybersecurity.
 
-- 🔭 Currently working on personal projects and improving my development skills.
-- 🌱 Learning Python, JavaScript, and modern web technologies.
-- 🔐 Exploring web security, ethical hacking, and cybersecurity.
-- 💡 Interested in open-source projects and continuous learning.
-- 🎮 Outside of coding: gaming, music, and technology.
+I enjoy turning ideas into real projects, exploring how systems work, and continuously challenging myself to learn something new.
 
-### <h1 align="center">⚙️ Tech Stack</h1>
+- 💻 Exploring software and web development.
+- 🔐 Learning web security and ethical hacking.
+- 🌱 Improving my programming fundamentals.
+- 🚀 Building personal projects and experimenting with new technologies.
+- 🎮 Into gaming, music, and everything tech-related.
 
-<p align="center">Languages & Web Development</p>
+---
 
-<p align="center">![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)</p>
-<p align="center">![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)</p>
-<p align="center">![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)</p>
-<p align="center">![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)</p>
-<p align="center">![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)</p>
+## ⚡ Technologies & Tools
 
-<p align="center">Tools & Environment</p>
+**Languages**
 
-<p align="center">![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)</p>
-<p align="center">![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)</p>
-<p align="center">![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)</p>
-<p align="center">![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
+</p>
 
-###<h1 align="center"> 🎯 Current Focus</h1>
+**Frameworks & Development**
 
-- Strengthening my programming fundamentals.
-- Developing practical software projects.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express" />
+</p>
+
+**Tools & Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash" />
+</p>
+
+---
+
+## 🎯 Currently Exploring
+
+- Strengthening programming fundamentals.
+- Building modern web applications.
 - Exploring web application security.
-- Learning through experimentation and hands-on practice.
+- Learning through hands-on projects.
+- Contributing to open-source projects.
 
-###<h1 align="center"> 📊 GitHub Statistics</h1>
+---
+
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent" height="165"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent" />
 </p>
 
 ---
 
 <p align="center">
-  **Thanks for visiting my profile!**
-  <br/>
-  *Always learning. Always building.*
+  <i>"Always learning. Always building. Never settling."</i>
 </p>
