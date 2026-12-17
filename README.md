@@ -56,14 +56,6 @@ I enjoy turning ideas into real projects, exploring how systems work, and contin
 
 ---
 
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Relmoo&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
----
 
 <p align="center">
   <i>"Always learning. Always building. Never settling."</i>
