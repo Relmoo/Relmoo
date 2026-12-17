@@ -10,9 +10,9 @@
 
 ---
 
-### 🧑‍💻 About Me
+### <h1 align="center">🧑‍💻 About Me</h1>
 
-I'm a developer passionate about software development and cybersecurity. I enjoy experimenting with new technologies, solving problems, and turning ideas into real projects.
+<p align="center">I'm a developer passionate about software development and cybersecurity. I enjoy experimenting with new technologies, solving problems, and turning ideas into real projects.</p>
 
 - 🔭 Currently working on personal projects and improving my development skills.
 - 🌱 Learning Python, JavaScript, and modern web technologies.
@@ -22,7 +22,7 @@ I'm a developer passionate about software development and cybersecurity. I enjoy
 
 ### ⚙️ Tech Stack
 
-**Languages & Web Development**
+<p align="center">Languages & Web Development</p>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -30,21 +30,21 @@ I'm a developer passionate about software development and cybersecurity. I enjoy
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-**Tools & Environment**
+<p align="center">Tools & Environment</p>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-### 🎯 Current Focus
+###<h1 align="center"> 🎯 Current Focus</h1>
 
 - Strengthening my programming fundamentals.
 - Developing practical software projects.
 - Exploring web application security.
 - Learning through experimentation and hands-on practice.
 
-### 📊 GitHub Statistics
+###<h1 align="center"> 📊 GitHub Statistics</h1>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Relmoo&show_icons=true&hide_border=true&theme=transparent" height="165"/>
