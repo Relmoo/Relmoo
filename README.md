@@ -1,7 +1,7 @@
-# 👋 Hey, I'm Relmo!
+# <h1 align="center">👋 Hey, I'm Relmo! </h1>
 
 <p align="center">
-  **Developer | Cybersecurity Enthusiast | Tech Explorer**
+  Developer | Cybersecurity Enthusiast | Tech Explorer
 </p>
 
 <p align="center">
