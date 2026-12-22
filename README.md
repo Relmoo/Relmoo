@@ -1,62 +1,103 @@
-# 👋 Hey, I'm Relmo!
+<!--
+  Hey, you viewed the source. You're my kind of person.
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Developer+%7C+Tech+Enthusiast;Exploring+Cybersecurity;Building+Things+That+Matter" />
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Developer • Cybersecurity Enthusiast • Lifelong Learner</b>
-</p>
+<a href="https://relmoo.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="100%" alt="Relmo, self-taught frontend developer, shown as an element inspected in browser DevTools">
+  </picture>
+</a>
 
----
+<br><br>
 
-## 🧑‍💻 About Me
+<a href="https://relmoo.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg"><img src="./assets/btn-portfolio-dark.svg" width="200" alt="Visit portfolio"></picture></a>
+<a href="https://github.com/Relmoyt?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg"><img src="./assets/btn-repos-dark.svg" width="200" alt="Browse repositories"></picture></a>
+<a href="#dependencies"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-stack-light.svg"><img src="./assets/btn-stack-dark.svg" width="200" alt="Jump to the stack"></picture></a>
 
-I'm Relmo, a developer passionate about technology, software engineering, and cybersecurity.
+</div>
 
-I enjoy turning ideas into real projects, exploring how systems work, and continuously challenging myself to learn something new.
+<br>
 
-- 💻 Exploring software and web development.
-- 🔐 Learning web security and ethical hacking.
-- 🌱 Improving my programming fundamentals.
-- 🚀 Building personal projects and experimenting with new technologies.
-- 🎮 Into gaming, music, and everything tech-related.
+Hi, I'm **Relmo**. I build for the web, I care how it *feels* to use, and I like knowing what's happening underneath. I learn by making creative things, breaking them, and making them better.
 
----
+## Box model
 
-## ⚡ Technologies & Tools
+Everything about me, in the only layout system I fully trust: content first, then the layers around it.
 
-**Languages**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/boxmodel-light.svg">
+  <img src="./assets/boxmodel-dark.svg" width="100%" alt="Content: frontend, web and programming. Padding: UI/UX design. Border: cybersecurity. Margin: gaming.">
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
-</p>
+## Dependencies
 
-**Frameworks & Development**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-dark.svg" width="100%" alt="Works with HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Git and GitHub. Exploring TypeScript, Python and advanced frontend development.">
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express" />
-</p>
+## Console
 
-**Tools & Environment**
+<sub>This one is interactive. Click a command to run it.</sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash" />
-</p>
+<details>
+<summary><code>&gt; relmo.whoami()</code></summary>
 
----
+```js
+{
+  name: "Relmo",
+  handle: "@Relmoyt",
+  role: "Frontend Developer",
+  interests: ["Programming", "Web Development", "UI/UX", "Gaming", "Cybersecurity"]
+}
+```
 
-## 🎯 Currently Exploring
+</details>
 
-- Strengthening programming fundamentals.
-- Building modern web applications.
-- Exploring web application security.
-- Learning through hands-on projects.
-- Contributing to open-source projects.
+<details>
+<summary><code>&gt; relmo.now()</code></summary>
 
----
+```diff
+  stack: HTML, CSS, JavaScript, React, Vite, Tailwind CSS
++ exploring: TypeScript
++ exploring: Python
++ exploring: advanced frontend development
+```
 
+</details>
 
-<p align="center">
-  <i>"Always learning. Always building. Never settling."</i>
-</p>
+<details>
+<summary><code>&gt; relmo.process()</code></summary>
+
+<br>
+
+**1. Get curious.** Find an idea, or a thing I don't understand yet.<br>
+**2. Build it.** A real, clickable version teaches more than a plan.<br>
+**3. Inspect it.** Does it look right? Feel right? Hold up?<br>
+**4. Refactor, repeat.**
+
+</details>
+
+<details>
+<summary><code>&gt; sudo relmo.secrets()</code></summary>
+
+```text
+Permission denied.
+Nice try, though. Curiosity is a good trait: keep it ethical.
+```
+
+</details>
+
+<br>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-dark.svg" width="100%" alt="End of page. Thanks for inspecting.">
+</picture>
+
+</div>
