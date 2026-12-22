@@ -39,13 +39,6 @@ Everything about me, in the only layout system I fully trust: content first, the
   <img src="./assets/stack-dark.svg" width="100%" alt="Works with HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Git and GitHub. Exploring TypeScript, Python and advanced frontend development.">
 </picture>
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
-  <img src="./assets/snake-dark.svg" width="100%" alt="Snake eating my GitHub contribution graph">
-</picture>
-
 ## Console
 
 <sub>This one is interactive. Click a command to run it.</sub>
